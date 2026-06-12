@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "inicio": "Home",
+    "servicios": "Services",
+    "nosotros": "About Us",
+    "portfolio": "Portfolio",
+    "contacto": "Contact"
+  },
+  "hero": {
+    "title": "We transform your brand into digital",
+    "subtitle": "Strategy, creativity and technology to take your business to the next level",
+    "cta": "Discover how"
+  },
+  "servicios": {
+    "title": "Our Services",
+    "subtitle": "Complete solutions for your digital presence",
+    "items": [
+      {
+        "title": "Social Media Management",
+        "desc": "We create and manage your social presence with strategic content that connects with your audience and delivers measurable results."
+      },
+      {
+        "title": "AI Video Creation",
+        "desc": "We produce stunning audiovisual content using artificial intelligence to maximize quality and reduce production time."
+      },
+      {
+        "title": "Web Design",
+        "desc": "We build modern, responsive, conversion-optimized websites that reflect the essence of your brand."
+      },
+      {
+        "title": "Educational Videos",
+        "desc": "We turn your knowledge into high-value training content with professional and dynamic video productions."
+      }
+    ]
+  },
+  "nosotros": {
+    "title": "About Us",
+    "desc1": "At <strong>El Prisma</strong> we are a digital marketing agency based in <strong>Segovia, Spain</strong>. We were born with the conviction that every brand has a unique story that deserves to be told brilliantly.",
+    "desc2": "We combine strategy, creativity and the latest technologies —such as artificial intelligence— to deliver solutions that truly make a difference. We believe in close collaboration, transparency, and results that drive your business forward."
+  },
+  "portfolio": {
+    "title": "Our Portfolio",
+    "subtitle": "Projects that speak for themselves",
+    "items": [
+      {
+        "title": "Social Media Campaign",
+        "category": "Social Media",
+        "desc": "Complete strategy for a local hospitality brand"
+      },
+      {
+        "title": "AI Corporate Video",
+        "category": "AI Video",
+        "desc": "Audiovisual production with artificial intelligence"
+      },
+      {
+        "title": "Corporate Website",
+        "category": "Web Design",
+        "desc": "Responsive website for a service company"
+      },
+      {
+        "title": "Interactive Online Course",
+        "category": "E-learning",
+        "desc": "Training platform with multimedia content"
+      }
+    ]
+  },
+  "contacto": {
+    "title": "Get in touch",
+    "subtitle": "Tell us about your project",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send message",
+      "placeholder_name": "Your name",
+      "placeholder_email": "you@email.com",
+      "placeholder_message": "Tell us about your project..."
+    },
+    "info": {
+      "location": "Segovia, Spain",
+      "email": "hello@elprisma.es"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 El Prisma. All rights reserved.",
+    "legal": "Legal Notice",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy"
+  }
+}

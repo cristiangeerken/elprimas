@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "inicio": "Inicio",
+    "servicios": "Servicios",
+    "nosotros": "Nosotros",
+    "portfolio": "Portfolio",
+    "contacto": "Contacto"
+  },
+  "hero": {
+    "title": "Transformamos tu marca en digital",
+    "subtitle": "Estrategia, creatividad y tecnología para llevar tu negocio al siguiente nivel",
+    "cta": "Descubre cómo"
+  },
+  "servicios": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Soluciones integrales para tu presencia digital",
+    "items": [
+      {
+        "title": "Gestión de Redes Sociales",
+        "desc": "Creamos y gestionamos tu presencia en redes con contenido estratégico que conecta con tu audiencia y genera resultados medibles."
+      },
+      {
+        "title": "Creación de Videos con IA",
+        "desc": "Producimos contenido audiovisual impactante utilizando inteligencia artificial para maximizar la calidad y reducir tiempos."
+      },
+      {
+        "title": "Diseño de Páginas Web",
+        "desc": "Desarrollamos sitios web modernos, responsivos y optimizados para conversión que reflejan la esencia de tu marca."
+      },
+      {
+        "title": "Videos Educativos",
+        "desc": "Transformamos tu conocimiento en contenido formativo de alto valor con producciones audiovisuales profesionales y dinámicas."
+      }
+    ]
+  },
+  "nosotros": {
+    "title": "Sobre Nosotros",
+    "desc1": "En <strong>El Prisma</strong> somos una agencia de marketing digital con sede en <strong>Segovia</strong>. Nacimos con la convicción de que cada marca tiene una historia única que merece ser contada de forma brillante.",
+    "desc2": "Combinamos estrategia, creatividad y las últimas tecnologías —como la inteligencia artificial— para ofrecer soluciones que realmente marcan la diferencia. Creemos en el trabajo cercano, la transparencia y los resultados que impulsan tu negocio."
+  },
+  "portfolio": {
+    "title": "Nuestro Portfolio",
+    "subtitle": "Proyectos que hablan por sí solos",
+    "items": [
+      {
+        "title": "Campaña Redes Sociales",
+        "category": "Social Media",
+        "desc": "Estrategia integral para marca local de hostelería"
+      },
+      {
+        "title": "Video Corporativo IA",
+        "category": "Video IA",
+        "desc": "Producción audiovisual con inteligencia artificial"
+      },
+      {
+        "title": "Web Corporativa",
+        "category": "Web Design",
+        "desc": "Sitio web responsivo para empresa de servicios"
+      },
+      {
+        "title": "Curso Online Interactivo",
+        "category": "E-learning",
+        "desc": "Plataforma formativa con contenido multimedia"
+      }
+    ]
+  },
+  "contacto": {
+    "title": "Contacta con nosotros",
+    "subtitle": "Cuéntanos tu proyecto y hablemos",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "message": "Mensaje",
+      "submit": "Enviar mensaje",
+      "placeholder_name": "Tu nombre",
+      "placeholder_email": "tu@email.com",
+      "placeholder_message": "Cuéntanos sobre tu proyecto..."
+    },
+    "info": {
+      "location": "Segovia, España",
+      "email": "hola@elprisma.es"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 El Prisma. Todos los derechos reservados.",
+    "legal": "Aviso Legal",
+    "privacy": "Política de Privacidad",
+    "cookies": "Política de Cookies"
+  }
+}
